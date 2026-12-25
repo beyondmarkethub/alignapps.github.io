@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beyondmarkethub.github.io/alignapps.github.io/sitemap.xml

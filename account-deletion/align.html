@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Align Account Deletion Guide — Align Apps</title>
+  <meta name="description" content="How to deactivate your Align account or request permanent account and data deletion." />
+  <link rel="icon" href="../assets/images/align-logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../index.html"><img class="brand-mark" src="../assets/images/align-logo.svg" alt="" width="32" height="32" /><span>Align Apps</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Home</a><a href="../apps/index.html">Our Apps</a><a href="../about.html">About</a><a href="../support.html">Support</a><a href="../faq.html">FAQs</a><a href="../contact.html">Contact</a>
+      </nav>
+      <div class="header-actions"><a class="btn btn-primary btn-sm" href="../apps/align/index.html">Align App</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">☰</button></div>
+    </div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="../index.html">Home</a><a href="../apps/index.html">Our Apps</a><a href="../about.html">About</a><a href="../support.html">Support</a><a href="../faq.html">FAQs</a><a href="../contact.html">Contact</a></nav>
+  </header>
+  <main id="main" class="doc-shell">
+    <div class="wrap doc-wrap">
+      <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../apps/align/index.html">Align</a> / <span>Account Deletion</span></div>
+      <h1>Account Deletion</h1>
+  <p class="last-updated">Last updated: November 25, 2026 &nbsp;·&nbsp; Effective: November 25, 2026</p>
+
+  <div class="callout callout-info">
+    <div>This page explains how Align users can deactivate their account, reactivate it within the recovery window, or request permanent account and data deletion.</div>
+  </div>
+
+  <nav class="toc">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#s1">How to Deactivate Your Account In-App</a></li>
+      <li><a href="#s2">What Happens After Deactivation?</a></li>
+      <li><a href="#s3">Backend Purge Schedule &amp; Affected Data</a></li>
+      <li><a href="#s4">Data That May Be Retained</a></li>
+      <li><a href="#s5">Direct Permanent Deletion Request</a></li>
+      <li><a href="#s6">Related Documents</a></li>
+      <li><a href="#s7">Contact Us</a></li>
+    </ol>
+  </nav>
+
+  <!-- Section 1 -->
+  <div class="doc-section" id="s1">
+    <h2>1. How to Deactivate Your Account In-App</h2>
+    <p>You can deactivate your account directly within the Align mobile application ("App"):</p>
+    <ul>
+      <li>Open the Align app</li>
+      <li>Go to <strong>Settings</strong> (or the <strong>Sidebar</strong>) → <strong>Data &amp; Privacy</strong></li>
+      <li>Select <strong>Deactivate Account</strong></li>
+      <li>Select a reason and confirm your request</li>
+    </ul>
+
+    <div class="callout callout-info">
+      <div>ℹ️ In-app deactivation places your account in a 180-day reactivation window. To request immediate permanent deletion without waiting for automated cleanup, see <a href="#s5">Section 5</a>.</div>
+    </div>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="doc-section" id="s2">
+    <h2>2. What Happens After Deactivation?</h2>
+    <p>Upon confirming account deactivation, the following occurs immediately:</p>
+    <ul>
+      <li>Your account is marked as <code>deactivated</code> in our database and you are signed out of the App.</li>
+      <li>If you have an active Pro pass, your active Pro record is removed upon deactivation.</li>
+      <li>Your account enters a <strong>180-day</strong> reactivation window (<code>data_available_until</code>).</li>
+      <li>You may reactivate your account by signing in again within the 180-day window.</li>
+    </ul>
+  </div>
+
+  <!-- Section 3 -->
+  <div class="doc-section" id="s3">
+    <h2>3. Backend Purge Schedule &amp; Affected Data</h2>
+    <p>If you do not reactivate your account, Align's automated nightly backend cleanup purges reminders and notification logs <strong>365 days</strong> after deactivation. Direct deletion requests submitted via email (§5) are processed within <strong>30 days</strong>.</p>
+    <p>A full account deletion covers:</p>
+    <ul>
+      <li>Expense reminders, manual expenses, and payment history</li>
+      <li>Income entries and payment history</li>
+      <li>Receipt metadata records in Supabase</li>
+      <li>Notification logs and push notification tokens</li>
+    </ul>
+    <p><strong>Local device data:</strong> Files and caches stored solely on your phone — including saved receipt files (<code>receipt_*.jpg/png/pdf</code>), local MMKV app cache, Pending SMS Reviews, the AES-256-GCM encrypted native SMS queue, and the 14-day SHA-256 SMS deduplication cache — remain on your device until you clear app storage or uninstall the Align app.</p>
+  </div>
+
+  <!-- Section 4 -->
+  <div class="doc-section" id="s4">
+    <h2>4. Data That May Be Retained</h2>
+    <p>As a stated policy commitment, certain information may be retained for up to <strong>7 years</strong>, or longer if required by applicable tax, accounting, fraud prevention, legal, regulatory, or security obligations (note: our database currently retains payment records indefinitely without an automated 7-year purge schedule unless manually removed):</p>
+    <ul>
+      <li>Name and email address</li>
+      <li>Subscription history and transaction references</li>
+      <li>Payment and billing records processed through Razorpay</li>
+    </ul>
+    <p>Retained records are stored securely and used only for the purposes described in our <a href="../privacy/align.html">Privacy Policy</a> and <a href="../terms/align.html">Terms of Service</a>.</p>
+  </div>
+
+  <!-- Section 5 -->
+  <div class="doc-section" id="s5">
+    <h2>5. Direct Permanent Deletion Request</h2>
+    <p>If you wish to request permanent deletion of your account and personal data without waiting for the automated backend cleanup schedule, please contact us by email. Direct deletion requests are processed within <strong>30 days</strong>.</p>
+    <div class="card">
+      <h3>Permanent Deletion Request</h3>
+      <p>Email: <a href="mailto:alignapps4@gmail.com">alignapps4@gmail.com</a></p>
+      <p>Subject Line: <strong>Immediate Data Deletion Request</strong></p>
+    </div>
+  </div>
+
+  <!-- Section 6 -->
+  <div class="doc-section" id="s6">
+    <h2>6. Related Documents</h2>
+    <p>For more detailed information regarding your data usage and legal terms, please review:</p>
+    <ul>
+      <li><a href="../privacy/align.html">Privacy Policy</a></li>
+      <li><a href="../terms/align.html">Terms of Service</a></li>
+      <li><a href="../data-deletion/align.html">Data Deletion Guide</a></li>
+    </ul>
+  </div>
+
+  <!-- Section 7 -->
+  <div class="doc-section" id="s7">
+    <h2>7. Contact Us</h2>
+    <p>If you have any questions or concerns regarding account deletion, data retention, or your privacy rights, please contact us:</p>
+    <div class="card">
+      <h3>Get in touch</h3>
+      <p>We aim to respond to all privacy and account enquiries within 30 days.</p>
+      <p><a href="mailto:alignapps4@gmail.com">✉️ alignapps4@gmail.com</a></p>
+    </div>
+  </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+        <span>&copy; <span data-year>2026</span> Align Apps. All rights reserved.</span>
+        <span><a href="../privacy/align.html">Privacy Policy</a> &middot; <a href="../terms/align.html">Terms of Service</a> &middot; <a href="../account-deletion/align.html">Account Deletion</a> &middot; <a href="../data-deletion/align.html">Data Deletion</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

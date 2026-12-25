@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQs — Align Apps</title>
+  <meta name="description" content="Frequently asked questions about Align, SMS Transaction Tracking, Receipt OCR, Razorpay Pro passes, and account deletion." />
+  <link rel="icon" href="assets/images/align-logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/images/align-logo.svg" alt="" width="32" height="32" />
+        <span>Align Apps</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="apps/index.html">Our Apps</a>
+        <a href="about.html">About</a>
+        <a href="support.html">Support</a>
+        <a href="faq.html" aria-current="page">FAQs</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="apps/align/index.html">Explore Align</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="apps/index.html">Our Apps</a>
+      <a href="about.html">About</a>
+      <a href="support.html">Support</a>
+      <a href="faq.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="section">
+    <div class="wrap">
+      <div class="doc-wrap">
+        <span class="eyebrow">Frequently Asked Questions</span>
+        <h1 style="margin-top:14px;">FAQs</h1>
+        <p class="lead">Answers to common questions about Align, privacy, billing, and data management.</p>
+
+        <div class="faq-list" style="margin-top:28px;">
+          <div class="faq-item open">
+            <button class="faq-btn" type="button" aria-expanded="true">
+              <span>Does Align scan my past SMS inbox messages?</span>
+              <span class="faq-icon">−</span>
+            </button>
+            <div class="faq-panel">
+              No. Optional Android SMS Transaction Tracking requests only <code>RECEIVE_SMS</code> after explicit in-app consent and listens solely to new incoming SMS broadcasts in real time. Raw SMS bodies are parsed in memory and never stored, logged, or uploaded.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              <span>Can I use Align without enabling SMS Tracking?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes. SMS Tracking, Receipt Scanning, and Spending Protection are completely optional. All core manual income, expense, and reminder features work without granting SMS permission.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              <span>Do Align Pro passes auto-renew?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              No. Align Pro Quarterly (90 days) and Yearly (365 days) passes are one-time, fixed-duration purchases processed via Razorpay and do not auto-renew.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              <span>Where are my scanned receipt images stored?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              Receipt images and PDFs (up to 2 MB) are stored locally on your device and are not uploaded to Supabase Storage. Only structured receipt metadata (merchant name, amount, dates, file metadata) syncs to your account.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              <span>How do I deactivate my account or request permanent data deletion?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              You can deactivate your account in-app under <strong>Settings (or Sidebar) → Data &amp; Privacy → Deactivate Account</strong> (180-day reactivation window), or email <a href="mailto:alignapps4@gmail.com">alignapps4@gmail.com</a> to request permanent deletion within 30 days. See the <a href="account-deletion/align.html">Account Deletion Guide</a>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img class="brand-mark" src="assets/images/align-logo.svg" alt="" width="28" height="28" />
+            <span>Align Apps</span>
+          </a>
+          <p class="muted" style="margin-top:12px; font-size:14.5px;">Central home for our mobile applications and legal documentation.</p>
+        </div>
+        <div>
+          <h2>Apps</h2>
+          <ul>
+            <li><a href="apps/index.html">All Apps</a></li>
+            <li><a href="apps/align/index.html">Align</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="privacy/index.html">Privacy Policy</a></li>
+            <li><a href="terms/index.html">Terms &amp; Conditions</a></li>
+            <li><a href="account-deletion/index.html">Account Deletion</a></li>
+            <li><a href="data-deletion/index.html">Data Deletion</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Support</h2>
+          <ul>
+            <li><a href="support.html">Customer Support</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="mailto:alignapps4@gmail.com">alignapps4@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>&copy; <span data-year>2026</span> Align Apps. All rights reserved.</span>
+        <span>Support: alignapps4@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

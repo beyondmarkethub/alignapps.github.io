@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Align Data Deletion Guide — Align Apps</title>
+  <meta name="description" content="How to delete individual expenses, income, receipts, reminders, or local SMS data in Align." />
+  <link rel="icon" href="../assets/images/align-logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../index.html"><img class="brand-mark" src="../assets/images/align-logo.svg" alt="" width="32" height="32" /><span>Align Apps</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Home</a><a href="../apps/index.html">Our Apps</a><a href="../about.html">About</a><a href="../support.html">Support</a><a href="../faq.html">FAQs</a><a href="../contact.html">Contact</a>
+      </nav>
+      <div class="header-actions"><a class="btn btn-primary btn-sm" href="../apps/align/index.html">Align App</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">☰</button></div>
+    </div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="../index.html">Home</a><a href="../apps/index.html">Our Apps</a><a href="../about.html">About</a><a href="../support.html">Support</a><a href="../faq.html">FAQs</a><a href="../contact.html">Contact</a></nav>
+  </header>
+  <main id="main" class="doc-shell">
+    <div class="wrap doc-wrap">
+      <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../apps/align/index.html">Align</a> / <span>Data Deletion</span></div>
+      <h1>Individual Data Deletion Guide</h1>
+  <p class="last-updated">Last updated: November 25, 2026 &nbsp;·&nbsp; Effective: November 25, 2026</p>
+
+  <div class="callout callout-info">
+    <div>In Align, you have complete control over your financial records. You can delete or archive individual expenses, income transactions, receipts, and reminders at any time <strong>without deleting your account</strong>.</div>
+  </div>
+
+  <nav class="toc">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#overview">Overview &amp; Privacy Principles</a></li>
+      <li><a href="#difference">Permanent Deletion vs. Archiving</a></li>
+      <li><a href="#expenses">How to Delete Individual Expenses</a></li>
+      <li><a href="#income">How to Delete Individual Income Entries</a></li>
+      <li><a href="#receipts">How to Permanently Delete Receipts &amp; Images</a></li>
+      <li><a href="#reminders">How to Delete or Archive Reminders</a></li>
+      <li><a href="#retention">Data Retention, Purge Timelines &amp; Synchronization</a></li>
+      <li><a href="#account-deletion">Full Account Deletion vs. Individual Deletion</a></li>
+      <li><a href="#contact">Contact &amp; Support</a></li>
+    </ol>
+  </nav>
+
+  <!-- Section 1 -->
+  <div class="doc-section" id="overview">
+    <h2>1. Overview &amp; Privacy Principles</h2>
+    <p>Align is built on the principle of minimal data retention and direct user control:</p>
+    <ul>
+      <li><strong>No Account Deletion Required:</strong> You never have to delete or reset your entire account just to remove inaccurate, outdated, or sensitive transactions.</li>
+      <li><strong>Immediate Action:</strong> Deleted records are removed from your active application views, monthly financial totals, and local caches instantaneously.</li>
+      <li><strong>Device Files Cleaned:</strong> When receipt attachments are permanently deleted, their corresponding image files are deleted from your local device filesystem as well.</li>
+      <li><strong>Notification Cancellation:</strong> Deleting a reminder immediately revokes any pending local system alarms and notifications scheduled for that specific reminder on your device.</li>
+    </ul>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="doc-section" id="difference">
+    <h2>2. Permanent Deletion vs. Archiving</h2>
+    <p>Align offers two distinct ways to manage unwanted or historical items:</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>Archiving (Move to Archive)</th>
+          <th>Permanent Deletion (Delete Permanently)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>What it does</strong></td>
+          <td>Marks the entry as inactive (<code>is_active = false</code>).</td>
+          <td>Completely removes the entry from the app and purges the record.</td>
+        </tr>
+        <tr>
+          <td><strong>App Visibility</strong></td>
+          <td>Hidden from your active dashboard; visible in the <em>Archived / Inactive</em> tab.</td>
+          <td>Instantly and irreversibly removed from all application screens and charts.</td>
+        </tr>
+        <tr>
+          <td><strong>Notifications</strong></td>
+          <td>Silenced / paused while the item remains archived.</td>
+          <td>Immediately cancelled in the device OS notification center.</td>
+        </tr>
+        <tr>
+          <td><strong>Can it be restored?</strong></td>
+          <td><strong>Yes.</strong> You can un-archive or reactivate it anytime.</td>
+          <td><strong>No.</strong> The action cannot be undone from within the app.</td>
+        </tr>
+        <tr>
+          <td><strong>Attached Receipt Files</strong></td>
+          <td>Preserved so you can reference documents later.</td>
+          <td>Permanently erased from local device storage and database.</td>
+        </tr>
+        <tr>
+          <td><strong>Best used for</strong></td>
+          <td>Completed loans, seasonal subscriptions, paused bills.</td>
+          <td>Mistakes, test data, cancelled transactions, unwanted personal records.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Section 3 -->
+  <div class="doc-section" id="expenses">
+    <h2>3. How to Delete Individual Expenses</h2>
+    <p>You can delete any single expense transaction from within the app:</p>
+
+    <div class="card">
+      <h4><span class="step-badge">1</span> Locate the Expense</h4>
+      <p>From the <strong>Home</strong> tab or the <strong>Analytics</strong> screen, tap on the specific expense transaction you wish to remove.</p>
+
+      <h4><span class="step-badge">2</span> Open Options</h4>
+      <p>On the <strong>Expense Details</strong> screen, tap the three-dot menu (<strong>•••</strong>) in the top header, or scroll down to the management actions.</p>
+
+      <h4><span class="step-badge">3</span> Select Delete Permanently</h4>
+      <p>Tap <strong>Delete Permanently</strong>. A bottom confirmation sheet will appear prompting you to verify your decision.</p>
+
+      <h4><span class="step-badge">4</span> Confirm Deletion</h4>
+      <p>Tap <strong>Delete Permanently</strong> on the confirmation sheet. The expense is immediately removed from your local device storage (MMKV) and cloud database. Your overall balances and monthly category totals update automatically.</p>
+    </div>
+
+    <div class="callout callout-info">
+      <div>💡 <em>Tip:</em> If an expense was linked to a receipt image, deleting the expense unlinks the receipt gracefully without deleting your receipt document, unless you choose to delete the receipt as well.</div>
+    </div>
+  </div>
+
+  <!-- Section 4 -->
+  <div class="doc-section" id="income">
+    <h2>4. How to Delete Individual Income Entries</h2>
+    <p>Individual income records (salaries, freelance invoices, dividends, or gifts) can be removed at any time:</p>
+
+    <div class="card">
+      <h4><span class="step-badge">1</span> Open the Income Record</h4>
+      <p>Navigate to your transactions or Income list and select the income entry you wish to delete.</p>
+
+      <h4><span class="step-badge">2</span> Access the Action Menu</h4>
+      <p>Tap the menu icon (<strong>•••</strong>) on the <strong>Income Details</strong> screen.</p>
+
+      <h4><span class="step-badge">3</span> Confirm Removal</h4>
+      <p>Select <strong>Delete Permanently</strong> (or <strong>Archive</strong> to keep it for tax history without displaying it on your active dashboard). Confirm on the prompt to purge the income entry.</p>
+    </div>
+  </div>
+
+  <!-- Section 5 -->
+  <div class="doc-section" id="receipts">
+    <h2>5. How to Permanently Delete Receipts &amp; Images</h2>
+    <p>Align allows you to scan and upload receipt photos for expense tracking. If you want to delete a receipt photo and its extracted OCR data:</p>
+
+    <div class="card">
+      <h4><span class="step-badge">1</span> Go to the Receipts Tab</h4>
+      <p>Tap <strong>Receipts</strong> in the bottom navigation bar to view your receipt library.</p>
+
+      <h4><span class="step-badge">2</span> Open the Receipt</h4>
+      <p>Tap the receipt card you want to delete to open the full-screen <strong>Receipt Detail</strong> viewer.</p>
+
+      <h4><span class="step-badge">3</span> Tap the Delete Action</h4>
+      <p>Tap the <strong>Delete</strong> button (trash icon). The <strong>Delete Receipt</strong> confirmation sheet will slide up displaying the receipt image filename.</p>
+
+      <h4><span class="step-badge">4</span> Confirm Permanent Deletion</h4>
+      <p>Tap <strong>Delete Permanently</strong>. When confirmed:</p>
+      <ul>
+        <li>The receipt metadata and OCR extraction records are deleted from the database.</li>
+        <li>The cached image file (e.g. <code>receipt_*.jpg</code>) is permanently deleted from your phone's local storage directory.</li>
+        <li>Any associated transaction remains intact, but its receipt attachment badge is cleanly unlinked.</li>
+      </ul>
+    </div>
+
+    <div class="callout callout-warn">
+      <div>⚠️ <strong>Permanent:</strong> Once a receipt image is deleted, it cannot be recovered from the app or our servers. Please ensure you have backed up any tax-critical invoices before confirming deletion.</div>
+    </div>
+  </div>
+
+  <!-- Section 6 -->
+  <div class="doc-section" id="reminders">
+    <h2>6. How to Delete or Archive Reminders</h2>
+    <p>Bill and subscription reminders can be either archived or permanently deleted:</p>
+
+    <div class="card">
+      <h4>Archiving a Reminder (Recommended for Paused Bills)</h4>
+      <ol>
+        <li>Open the <strong>Reminders</strong> tab.</li>
+        <li>Select the reminder card.</li>
+        <li>Tap <strong>Move to Archive</strong>.</li>
+        <li>The reminder is marked inactive, its upcoming scheduled alarms are dismissed, and it moves to the Archived section where it can be un-archived whenever needed.</li>
+      </ol>
+
+      <h4 style="margin-top: 20px;">Deleting a Reminder Permanently</h4>
+      <ol>
+        <li>Open the reminder's details screen.</li>
+        <li>Tap <strong>Delete Permanently</strong>.</li>
+        <li>Confirm on the <strong>Delete Reminder</strong> bottom sheet.</li>
+        <li>The recurring schedule rule is eradicated, all scheduled local OS notifications are cancelled, and the reminder is permanently removed.</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- Section 7 -->
+  <div class="doc-section" id="retention">
+    <h2>7. Data Retention, Purge Timelines &amp; Synchronization</h2>
+    <p>Align operates with strict, verifiable retention and purge mechanisms in accordance with our <a href="../privacy/align.html">Privacy Policy</a>:</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Data Category</th>
+          <th>When Deleted by User</th>
+          <th>Backend &amp; Storage Purge Timeline</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Individual Expenses &amp; Reminders</strong></td>
+          <td>Removed from device cache (MMKV) and UI immediately.</td>
+          <td>Deleted immediately from the cloud database; offline actions sync and clear upon reconnection. (If soft-deleted, scheduled reminders are purged within <strong>30 days</strong> by the automated nightly cleanup job.)</td>
+        </tr>
+        <tr>
+          <td><strong>Individual Receipts (Images &amp; OCR)</strong></td>
+          <td>Image/PDF file deleted from local phone storage immediately; removed from UI.</td>
+          <td>Database metadata record deleted immediately from the cloud database. Local file deleted via filesystem unlink.</td>
+        </tr>
+        <tr>
+          <td><strong>Individual Income Entries</strong></td>
+          <td>Hidden from app UI and local cache immediately.</td>
+          <td>Soft-deleted records are retained in the database for <strong>30 days</strong> for internal sync recovery, then permanently purged by the automated nightly cleanup job (2:00 AM UTC).</td>
+        </tr>
+        <tr>
+          <td><strong>SMS Pending Reviews, Encrypted Queue &amp; Dedup Cache (Android)</strong></td>
+          <td>Pending Reviews can be dismissed individually in Settings; disabling SMS Tracking stops future SMS capture without erasing existing local queue items.</td>
+          <td>Stored strictly on-device (never uploaded as raw SMS). Pending queue items clear as processed; the SHA-256 deduplication hash expires automatically after <strong>14 days</strong>. Clearing app storage or uninstalling removes all local SMS data.</td>
+        </tr>
+        <tr>
+          <td><strong>Notification Logs</strong></td>
+          <td>Pending alerts cancelled immediately.</td>
+          <td>Past delivery logs automatically purged after <strong>90 days</strong>.</td>
+        </tr>
+        <tr>
+          <td><strong>Account &amp; Auth Profile</strong></td>
+          <td><strong>Retained</strong> — unaffected by individual item deletions.</td>
+          <td>Only affected if you deactivate your account under Settings → Data &amp; Privacy → Deactivate Account or request deletion by email.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout callout-info">
+      <div>🔄 <strong>Offline Deletions:</strong> If you delete an item while offline or without internet access, Align executes the deletion locally immediately and queues a synchronization event in the local <code>SyncQueue</code>. As soon as connectivity is restored, the deletion command is sent to the backend, verified, and the queue entry is permanently purged.</div>
+    </div>
+  </div>
+
+  <!-- Section 8 -->
+  <div class="doc-section" id="account-deletion">
+    <h2>8. Full Account Deletion vs. Individual Deletion</h2>
+    <p>Please note that deleting individual transactions, receipts, or reminders is <strong>not</strong> the same as deleting your Align account:</p>
+    <ul>
+      <li><strong>Individual Deletion (This Guide):</strong> Deletes specific records while keeping your account active, your login credentials valid, and your remaining financial plans and categories intact.</li>
+      <li><strong>Full Account Deactivation &amp; Deletion:</strong> If you want to deactivate your entire Align account (180-day reactivation window) or request permanent deletion, go to <strong>Settings (or Sidebar) → Data &amp; Privacy → Deactivate Account</strong> in the app, or follow our step-by-step <a href="../account-deletion/align.html">Account Deletion Guide</a>.</li>
+    </ul>
+  </div>
+
+  <!-- Section 9 -->
+  <div class="doc-section" id="contact">
+    <h2>9. Contact &amp; Support</h2>
+    <p>If you have any questions about data deletion, encountering issues deleting an item, or wish to request an immediate manual purge of your records, please reach out to our privacy team:</p>
+
+    <div class="card">
+      <h3>Align Support &amp; Privacy</h3>
+      <p>Email: <a href="mailto:alignapps4@gmail.com">alignapps4@gmail.com</a></p>
+      <p>Subject Line: <strong>Data Deletion Enquiry</strong></p>
+      <p>Response Time: We aim to respond to all data and privacy inquiries within 48 to 72 business hours.</p>
+    </div>
+  </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+        <span>&copy; <span data-year>2026</span> Align Apps. All rights reserved.</span>
+        <span><a href="../privacy/align.html">Privacy Policy</a> &middot; <a href="../terms/align.html">Terms of Service</a> &middot; <a href="../account-deletion/align.html">Account Deletion</a> &middot; <a href="../data-deletion/align.html">Data Deletion</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
